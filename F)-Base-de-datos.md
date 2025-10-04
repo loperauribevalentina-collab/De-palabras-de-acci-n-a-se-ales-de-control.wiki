@@ -1,0 +1,1 @@
+como fue el proceso de carga, como está constituida, que significa cada cosa
