@@ -3,7 +3,7 @@
 
 Proyecto: De palabras de acción a señales de control
 
-Bienvenido/a al repositorio de De-palabras-de-acción-a-señales-de-control, un proyecto desarrollado como parte del proyecto final de aula Automatización 2.
+Bienvenido/a al repositorio de De-palabras-de-acci-n-a-se-ales-de-control, un proyecto desarrollado como parte del proyecto final de aula Automatización 2.
 
 Nuestro objetivo principal es aplicar los principios de Deep Learning para desarrollar un modelo de clasificación de imágenes médicas que sea capaz de detectar la presencia de neumonía a partir de radiografías de tórax. Este proyecto se enfoca en la implementación práctica de todo el proceso de construcción y entrenamiento de un modelo de este tipo.
 
