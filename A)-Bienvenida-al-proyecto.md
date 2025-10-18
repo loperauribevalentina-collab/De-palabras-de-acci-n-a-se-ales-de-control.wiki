@@ -5,13 +5,12 @@ Proyecto: De palabras de acción a señales de control
 
 Bienvenido/a al repositorio de De-palabras-de-acci-n-a-se-ales-de-control, un proyecto desarrollado como parte del proyecto final de aula Automatización 2.
 
-Nuestro objetivo principal es aplicar los principios de Deep Learning para desarrollar un modelo de clasificación de imágenes médicas que sea capaz de detectar la presencia de neumonía a partir de radiografías de tórax. Este proyecto se enfoca en la implementación práctica de todo el proceso de construcción y entrenamiento de un modelo de este tipo.
+Este proyecto explora el lenguaje neuronal asociado a las interfaces cerebro-computadora (BCI, por sus siglas en inglés), analizando cómo cambian los estímulos neuronales en los miembros superiores e inferiores durante diferentes procesos cognitivos, como imaginar, leer o visualizar acciones motoras.
+El objetivo es comprender los patrones de activación cerebral que acompañan estas tareas, con el fin de aportar información útil para el desarrollo de sistemas BCI más precisos y adaptativos.
 
-Para la construcción y validación de nuestro modelo, utilizamos el conjunto de datos público de radiografías de tórax para neumonía disponible en Kaggle (referencia: [Paul Mooney's Chest X-Ray Images (Pneumonia) Dataset](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia)).
+Para la construcción y validación de nuestro modelo, utilizamos un conjunto de datos ECG capturado por el equipo de investigación de la facultad de Ingenierías de la IUE al cual pertenecemos, haciendo uso de un casco de encefalografía de la marca Unicorn asociado a la plataforma Unicorn recorder para la grabación y almacenamiento de los datos
 
-Este trabajo no solo busca alcanzar una alta precisión en el diagnóstico, sino también entender y documentar cada etapa, desde el preprocesamiento de las imágenes hasta la evaluación final del rendimiento del modelo.
-
-Desarrolladores El equipo detrás de este proyecto está compuesto por:
+Desarrolladores; El equipo detrás de este proyecto está compuesto por:
 
 VALENTINA LOPERA URIBE https://github.com/loperauribevalentina-collab
 
