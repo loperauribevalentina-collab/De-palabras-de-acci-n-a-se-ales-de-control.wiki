@@ -1,7 +1,4 @@
-¿en qué consiste?
-¿Quiénes conformamos el proyecto?
-
-Proyecto: De palabras de acción a señales de control
+# Proyecto: De palabras de acción a señales de control
 
 Bienvenido/a al repositorio de De-palabras-de-acci-n-a-se-ales-de-control, un proyecto desarrollado como parte del proyecto final de aula Automatización 2.
 
