@@ -1,4 +1,26 @@
 poner teoría neurociencia
+# que es bci
+<img width="889" height="347" alt="image" src="https://github.com/user-attachments/assets/585c47fe-28da-4402-ae82-726fec31b42d" />
+
+<img width="775" height="402" alt="image" src="https://github.com/user-attachments/assets/3f549c5f-e7a6-409d-a414-915a06c1487f" />
+
+# cuales son las aplicaciones de este proyecto
+## que es mi
+<img width="278" height="331" alt="image" src="https://github.com/user-attachments/assets/acfa5627-c628-4dbb-bca6-ada2a8db0e6f" />
+
+## que es mo
+<img width="322" height="283" alt="image" src="https://github.com/user-attachments/assets/1f97e6c4-d496-475b-a5d3-f87c5d254516" />
+
+## que es aw
+<img width="365" height="272" alt="image" src="https://github.com/user-attachments/assets/b883ae8a-e5ec-44b3-b50e-9417e1bcedd9" />
+
+## como se relacionan las 3 anteriores
+<img width="673" height="354" alt="image" src="https://github.com/user-attachments/assets/e5a876ed-323b-40c8-b28b-015deeaf0c07" />
+
+# hablar de la importancia de los filtros digitales
+<img width="673" height="332" alt="image" src="https://github.com/user-attachments/assets/1b98321b-a085-462c-bf99-28f62da66f25" />
+
+
 
 <img width="2332" height="1605" alt="image" src="https://github.com/user-attachments/assets/5febf352-8792-40b7-bbe6-a84fda338475" />
 
