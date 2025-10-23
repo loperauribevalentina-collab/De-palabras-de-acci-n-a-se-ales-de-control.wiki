@@ -32,21 +32,17 @@ Se verificó la impedancia de cada canal (valores ideales < 10 kΩ).
 
 Una vez obtenida la calibración correcta, se inició la adquisición de datos.
 
-## 3. Proceso de adquisición de datos
+## Proceso de adquisición de datos
 
 Durante la captura de datos, el sujeto realizó una serie de tareas mentales o de control motor imaginado, dependiendo del objetivo experimental.
 Cada sesión tuvo una duración aproximada de 5 a 10 minutos, registrando las variaciones de potencial eléctrico en microvoltios (µV) a una frecuencia de muestreo de 250 Hz.
 
 El software Unicorn Suite Recorder permitió guardar los datos en formato .CSV o .TXT, con etiquetas temporales que facilitan su posterior procesamiento y segmentación para el entrenamiento de modelos de aprendizaje automático (por ejemplo, SVM o CNN1D).
 
-## 4. Medio de comunicación y almacenamiento
+## Medio de comunicación y almacenamiento
 
-### Medio de transmisión: 
-Bluetooth Low Energy (BLE)
-### Rango de frecuencia EEG capturada: 
-0.5 – 30 Hz
-### Formato de salida de datos: 
-CSV con columnas correspondientes a cada canal y marcas temporales
-### Software de apoyo: 
-Unicorn Recorder y MATLAB/Python para el análisis posterior
+El Medio de transmisión fue por Bluetooth Low Energy (BLE)
+El Rango de frecuencia EEG capturada fue de 0.5 – 30 Hz
+El Formato de salida de datos fue tipo CSV con columnas correspondientes a cada canal y marcas temporales
+El Software de apoyo fue Unicorn Recorder y MATLAB/Python para el análisis posterior
 
