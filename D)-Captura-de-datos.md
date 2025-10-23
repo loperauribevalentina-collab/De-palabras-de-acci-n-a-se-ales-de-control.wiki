@@ -22,19 +22,15 @@ Se ajustó el Unicorn Hybrid Black de forma que los electrodos quedaran firmemen
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/ac1325e5-0edb-47d9-8318-2ccbcf1e3352" />
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/a4af9489-ac0b-4c27-bced-62be4ff7bbd2" />
 
+## Conexión y calibración
 
+El sistema fue sincronizado con el software Unicorn Recorder, encargado de la visualización y almacenamiento de las señales EEG.
+Durante esta etapa se verificó la impedancia de cada canal, representada gráficamente mediante indicadores de color:
 
-## Proceso de adquisición de datos
+🟢 Verde: 
+Canal con buena señal (impedancia baja).
 
-Durante la captura de datos, el sujeto realizó una serie de tareas mentales o de control motor imaginado, dependiendo del objetivo experimental.
-Cada sesión tuvo una duración aproximada de 5 a 10 minutos, registrando las variaciones de potencial eléctrico en microvoltios (µV) a una frecuencia de muestreo de 250 Hz.
+🔴 Rojo: 
+Canal con señal deficiente (impedancia alta o contacto inadecuado).
 
-El software Unicorn Suite Recorder permitió guardar los datos en formato .CSV o .TXT, con etiquetas temporales que facilitan su posterior procesamiento y segmentación para el entrenamiento de modelos de aprendizaje automático (por ejemplo, SVM o CNN1D).
-
-## Medio de comunicación y almacenamiento
-
-* El Medio de transmisión fue por Bluetooth Low Energy (BLE)
-* El Rango de frecuencia EEG capturada fue de 0.5 – 30 Hz
-* El Formato de salida de datos fue tipo CSV con columnas correspondientes a cada canal y marcas temporales
-* El Software de apoyo fue Unicorn Recorder y MATLAB/Python para el análisis posterior
-
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/1bbc7f28-1639-4477-b1f8-03431e8b3f32" />
