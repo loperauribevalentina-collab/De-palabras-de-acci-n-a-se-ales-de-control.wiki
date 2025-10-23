@@ -1,4 +1,4 @@
-poner teoría neurociencia
+
 # ¿Qué es BCI?
 
 El campo de la Neurociencia Computacional se vincula de manera crítica con el desarrollo de las Interfaces Cerebro-Computadora (BCI), que representan una de las áreas más prometedoras de la ingeniería biomédica y la informática. BCI es un sistema de comunicación directa entre el cerebro y un dispositivo externo (como una computadora o una neuroprótesis), que no requiere el uso de nervios o músculos periféricos. Su función principal es adquirir, analizar y traducir la actividad neuronal en comandos de control en tiempo real.
