@@ -15,7 +15,8 @@ Las BCI se clasifican típicamente según su método de adquisición de la seña
 ### No Invasivas (EEG): 
 Utilizan electrodos colocados en el cuero cabelludo para medir la actividad eléctrica de grandes poblaciones neuronales (Electroencefalografía). Aunque ofrecen baja resolución espacial, son seguras y fáciles de usar, siendo las más comunes en investigación.
 
-********### Invasivas (ECoG, Microelectrodos): Implican la implantación quirúrgica de electrodos directamente en la corteza cerebral (Electrocorticografía) o en el tejido neuronal. Esto proporciona señales de mayor ancho de banda y resolución, cruciales para aplicaciones clínicas de alta precisión, como la restauración del control motor en pacientes con parálisis severa.********
+### Invasivas (ECoG, Microelectrodos):
+Implican la implantación quirúrgica de electrodos directamente en la corteza cerebral (Electrocorticografía) o en el tejido neuronal. Esto proporciona señales de mayor ancho de banda y resolución, cruciales para aplicaciones clínicas de alta precisión, como la restauración del control motor en pacientes con parálisis severa.
 
 <img width="775" height="402" alt="image" src="https://github.com/user-attachments/assets/3f549c5f-e7a6-409d-a414-915a06c1487f" />
 
