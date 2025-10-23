@@ -41,8 +41,8 @@ El software Unicorn Suite Recorder permitió guardar los datos en formato .CSV o
 
 ## Medio de comunicación y almacenamiento
 
-El Medio de transmisión fue por Bluetooth Low Energy (BLE)
-El Rango de frecuencia EEG capturada fue de 0.5 – 30 Hz
-El Formato de salida de datos fue tipo CSV con columnas correspondientes a cada canal y marcas temporales
-El Software de apoyo fue Unicorn Recorder y MATLAB/Python para el análisis posterior
+* El Medio de transmisión fue por Bluetooth Low Energy (BLE)
+* El Rango de frecuencia EEG capturada fue de 0.5 – 30 Hz
+* El Formato de salida de datos fue tipo CSV con columnas correspondientes a cada canal y marcas temporales
+* El Software de apoyo fue Unicorn Recorder y MATLAB/Python para el análisis posterior
 
