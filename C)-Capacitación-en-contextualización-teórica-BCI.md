@@ -33,10 +33,20 @@ En el contexto de las Interfaces Cerebro-Computadora (BCI), MI se utiliza como e
 
 <img width="278" height="331" alt="image" src="https://github.com/user-attachments/assets/acfa5627-c628-4dbb-bca6-ada2a8db0e6f" />
 
-## que es mo
+## ¿Qué es MO?
+
+La Observación Motora (Motor Observation) es un proceso cognitivo y neurofisiológico que consiste en observar a otra persona realizando una acción o movimiento específico. Este proceso, que puede parecer pasivo, desencadena una intensa actividad en el cerebro del observador, activando circuitos neurales similares a los que se activarían si la persona estuviera realizando la acción por sí misma. Esta activación se debe principalmente al sistema de Neuronas Espejo (Mirror Neurons), descubiertas en primates y presentes también en humanos, que se disparan tanto al realizar una acción con un propósito como al observar a otro individuo realizarla.
+
+Esta simulación interna de la acción observada tiene profundas implicaciones para el aprendizaje motor y la neurorehabilitación. Al observar un movimiento, el cerebro del observador lo está codificando y, en esencia, "practicando" internamente, lo cual refuerza las representaciones corticales y las vías neuronales asociadas con ese movimiento.
+
 <img width="322" height="283" alt="image" src="https://github.com/user-attachments/assets/1f97e6c4-d496-475b-a5d3-f87c5d254516" />
 
-## que es aw
+## Qué es AW?
+
+El término Action Words (palabras de acción) en neurociencia y psicolingüística se refiere a los verbos y sustantivos que describen directamente una acción o movimiento corporal (como patear, coser, agarrar, correr). La relevancia de estas palabras radica en que su procesamiento no es puramente lingüístico, sino que involucra los sistemas motores y sensoriales del cerebro. Cuando una persona escucha, lee o piensa en una palabra de acción, se produce una activación automática en las áreas de la corteza cerebral responsables de ejecutar o simular esa acción en la vida real, lo que se conoce como cognición corporeizada (embodied cognition).
+
+Esta conexión entre el lenguaje y la acción se ha demostrado mediante estudios de neuroimagen (fMRI) y estimulación magnética transcraneal (TMS), que confirman que la comprensión de verbos de mano (agarrar) activa la corteza motora de la mano, mientras que los verbos de pie (patear) activan la corteza motora del pie, y así sucesivamente. Este fenómeno sugiere que el significado de las palabras de acción está intrínsecamente ligado a la experiencia sensoriomotora. En el contexto de las BCI, aunque no se usan directamente como comandos, la comprensión de cómo el cerebro codifica las action words puede informar el diseño de modelos de decodificación más precisos, especialmente aquellos que buscan interpretar intenciones motoras complejas a partir de la actividad neuronal.
+
 <img width="365" height="272" alt="image" src="https://github.com/user-attachments/assets/b883ae8a-e5ec-44b3-b50e-9417e1bcedd9" />
 
 ## como se relacionan las 3 anteriores
