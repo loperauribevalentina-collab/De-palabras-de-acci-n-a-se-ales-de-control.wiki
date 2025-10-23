@@ -13,9 +13,6 @@ Antes de iniciar la toma de datos, se siguió un protocolo estandarizado para as
 * ### Ambiente controlado:
 El registro se realizó en un laboratorio con baja interferencia eléctrica y mínima contaminación auditiva o visual.
 
-* ### Preparación del sujeto: 
-Se limpió el cuero cabelludo en las zonas de contacto con los electrodos utilizando alcohol isopropílico para reducir la impedancia.
-
 * ### Montaje del casco: 
 Se ajustó el Unicorn Hybrid Black de forma que los electrodos quedaran firmemente en contacto con el cuero cabelludo. Se aplicó una pequeña cantidad de gel conductor.
 
