@@ -6,31 +6,18 @@ El casco cuenta con 8 electrodos activos dispuestos sobre el cuero cabelludo seg
 
 El sistema se comunica de forma inalámbrica mediante Bluetooth, lo que facilita la adquisición de señales sin interferencias de movimiento ni cables excesivos. El software de control empleado fue Unicorn Suite, el cual permite visualizar, filtrar y almacenar los datos EEG en tiempo real.
 
-## Preparación y montaje del sistema
+## Preparación del entorno y del participante
 
-Antes de iniciar la toma de datos, se llevó a cabo el siguiente procedimiento:
+Antes de iniciar la toma de datos, se siguió un protocolo estandarizado para asegurar la calidad de las señales EEG:
 
-### Preparación del sujeto:
+* Ambiente controlado: el registro se realizó en un laboratorio con baja interferencia eléctrica y mínima contaminación auditiva o visual.
 
-* El participante se sentó en una posición cómoda, en un ambiente controlado y libre de ruidos eléctricos.
+* Preparación del sujeto: se limpió el cuero cabelludo en las zonas de contacto con los electrodos utilizando alcohol isopropílico para reducir la impedancia.
 
-* Se limpiaron las zonas del cuero cabelludo donde se ubicarían los electrodos, usando alcohol isopropílico, para reducir la impedancia y mejorar la conductividad eléctrica.
+* Montaje del casco: se ajustó el Unicorn Hybrid Black de forma que los electrodos quedaran firmemente en contacto con el cuero cabelludo. Se aplicó una pequeña cantidad de gel conductor.
 
-### Colocación del casco:
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/ac1325e5-0edb-47d9-8318-2ccbcf1e3352" />
 
-* El Unicorn Hybrid Black se posicionó sobre la cabeza, ajustando las bandas laterales para un contacto firme.
-
-* Los electrodos se ubicaron en las posiciones Fp1, Fp2, C3, C4, P3, P4, O1 y O2, de acuerdo al sistema 10–20 mostrado en la figura.
-
-* Se aplicó una pequeña cantidad de gel conductor en cada electrodo para optimizar la calidad de la señal.
-
-### Conexión y calibración:
-
-* El dispositivo se sincronizó vía Bluetooth con el software Unicorn Recorder.
-
-* Se verificó la impedancia de cada canal (valores ideales < 10 kΩ).
-
-* Una vez obtenida la calibración correcta, se inició la adquisición de datos.
 
 ## Proceso de adquisición de datos
 
