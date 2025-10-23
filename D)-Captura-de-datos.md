@@ -36,3 +36,16 @@ Canal con señal deficiente (impedancia alta o contacto inadecuado).
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/1bbc7f28-1639-4477-b1f8-03431e8b3f32" />
 
 La calibración se repitió hasta que al menos el 80% de los canales presentaran una señal aceptable. Esta verificación es fundamental antes de iniciar la grabación.
+
+## Registro de señales EEG
+
+Una vez completada la calibración, se procedió a la captura de datos en tiempo real.
+El software muestra las señales EEG en microvoltios (µV), actualizadas continuamente. Cada canal (Ch1–Ch8) corresponde a un electrodo del casco.
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/d79d9f57-27e8-452c-80b5-0d501891658f" />
+
+
+Durante esta fase, el sujeto permaneció en reposo con los ojos abiertos y cerrados de forma alternada para observar variaciones en la actividad alfa y beta.
+En otras sesiones, se realizaron tareas motoras imaginadas (como imaginar el movimiento de la mano derecha o izquierda), para obtener datos aplicables a sistemas de control BCI.
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/b31a6255-a594-4642-8456-22433c7ddacd" />
