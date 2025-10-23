@@ -18,9 +18,14 @@ Utilizan electrodos colocados en el cuero cabelludo para medir la actividad elé
 ### Invasivas (ECoG, Microelectrodos):
 Implican la implantación quirúrgica de electrodos directamente en la corteza cerebral (Electrocorticografía) o en el tejido neuronal. Esto proporciona señales de mayor ancho de banda y resolución, cruciales para aplicaciones clínicas de alta precisión, como la restauración del control motor en pacientes con parálisis severa.
 
+
+
+# Aplicaciones de proyectos con BCI 
+
 <img width="775" height="402" alt="image" src="https://github.com/user-attachments/assets/3f549c5f-e7a6-409d-a414-915a06c1487f" />
 
-# cuales son las aplicaciones de este proyecto
+Teniendo en cuenta la arquitectura BCI, donde las señales neuronales se adquieren, procesan y decodifican, un proyecto en neurociencia computacional puede enfocarse en diversas aplicaciones de control y asistencia. La salida del sistema de Procesamiento de Señal puede traducirse directamente en comandos para Neuroprótesis, permitiendo a usuarios con parálisis o movilidad limitada controlar dispositivos externos como brazos robóticos o sillas de ruedas. Alternativamente, el sistema puede facilitar la Comunicación Aumentativa y Alternativa, por ejemplo, mediante un P300 Speller, donde los patrones de actividad cerebral permiten al usuario seleccionar letras en una pantalla para componer mensajes. Finalmente, BCI se extiende a aplicaciones de neurojuegos (Neurogame control) y entretenimiento, creando entornos virtuales o interactivos que el usuario puede manipular únicamente con la actividad mental, lo cual es útil tanto para el ocio como para tareas de rehabilitación y entrenamiento cognitivo, a menudo incorporando Retroalimentación Sensorial para cerrar el lazo de control
+
 ## que es mi
 <img width="278" height="331" alt="image" src="https://github.com/user-attachments/assets/acfa5627-c628-4dbb-bca6-ada2a8db0e6f" />
 
