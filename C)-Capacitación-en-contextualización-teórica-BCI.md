@@ -26,7 +26,11 @@ Implican la implantación quirúrgica de electrodos directamente en la corteza c
 
 Teniendo en cuenta la arquitectura BCI, donde las señales neuronales se adquieren, procesan y decodifican, un proyecto en neurociencia computacional puede enfocarse en diversas aplicaciones de control y asistencia. La salida del sistema de Procesamiento de Señal puede traducirse directamente en comandos para Neuroprótesis, permitiendo a usuarios con parálisis o movilidad limitada controlar dispositivos externos como brazos robóticos o sillas de ruedas. Alternativamente, el sistema puede facilitar la Comunicación Aumentativa y Alternativa, por ejemplo, mediante un P300 Speller, donde los patrones de actividad cerebral permiten al usuario seleccionar letras en una pantalla para componer mensajes. Finalmente, BCI se extiende a aplicaciones de neurojuegos (Neurogame control) y entretenimiento, creando entornos virtuales o interactivos que el usuario puede manipular únicamente con la actividad mental, lo cual es útil tanto para el ocio como para tareas de rehabilitación y entrenamiento cognitivo, a menudo incorporando Retroalimentación Sensorial para cerrar el lazo de control
 
-## que es mi
+## ¿Qué es MI?
+La Imaginación Motora (Motor Imagery - IM) es un proceso cognitivo en el que un individuo simula mentalmente la realización de un movimiento o acción sin ejecutarla físicamente. Es un fenómeno de la neurociencia donde las áreas cerebrales responsables de la planificación y ejecución del movimiento (como la corteza motora y premotora) se activan de manera similar a como lo harían durante el movimiento real.
+
+En el contexto de las Interfaces Cerebro-Computadora (BCI), MI se utiliza como el principal paradigma de control endógeno. El usuario entrena para evocar patrones cerebrales distintos (por ejemplo, imaginar el movimiento de la mano izquierda versus la mano derecha), y el sistema BCI aprende a decodificar estas intenciones para convertirlas en comandos de control para dispositivos externos.
+
 <img width="278" height="331" alt="image" src="https://github.com/user-attachments/assets/acfa5627-c628-4dbb-bca6-ada2a8db0e6f" />
 
 ## que es mo
