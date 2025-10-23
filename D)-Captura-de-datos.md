@@ -34,3 +34,5 @@ Canal con buena señal (impedancia baja).
 Canal con señal deficiente (impedancia alta o contacto inadecuado).
 
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/1bbc7f28-1639-4477-b1f8-03431e8b3f32" />
+
+La calibración se repitió hasta que al menos el 80% de los canales presentaran una señal aceptable. Esta verificación es fundamental antes de iniciar la grabación.
