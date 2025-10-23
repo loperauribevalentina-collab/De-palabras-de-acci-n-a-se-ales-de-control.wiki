@@ -10,7 +10,7 @@ El sistema se comunica de forma inalámbrica mediante Bluetooth, lo que facilita
 
 Antes de iniciar la toma de datos, se siguió un protocolo estandarizado para asegurar la calidad de las señales EEG:
 
-### * Ambiente controlado: el registro se realizó en un laboratorio con baja interferencia eléctrica y mínima contaminación auditiva o visual.
+### * Ambiente controlado:### el registro se realizó en un laboratorio con baja interferencia eléctrica y mínima contaminación auditiva o visual.
 
 ### * Preparación del sujeto: se limpió el cuero cabelludo en las zonas de contacto con los electrodos utilizando alcohol isopropílico para reducir la impedancia.
 
