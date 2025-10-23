@@ -12,25 +12,25 @@ Antes de iniciar la toma de datos, se llevó a cabo el siguiente procedimiento:
 
 ### Preparación del sujeto:
 
-El participante se sentó en una posición cómoda, en un ambiente controlado y libre de ruidos eléctricos.
+* El participante se sentó en una posición cómoda, en un ambiente controlado y libre de ruidos eléctricos.
 
-Se limpiaron las zonas del cuero cabelludo donde se ubicarían los electrodos, usando alcohol isopropílico, para reducir la impedancia y mejorar la conductividad eléctrica.
+* Se limpiaron las zonas del cuero cabelludo donde se ubicarían los electrodos, usando alcohol isopropílico, para reducir la impedancia y mejorar la conductividad eléctrica.
 
 ### Colocación del casco:
 
-El Unicorn Hybrid Black se posicionó sobre la cabeza, ajustando las bandas laterales para un contacto firme.
+* El Unicorn Hybrid Black se posicionó sobre la cabeza, ajustando las bandas laterales para un contacto firme.
 
-Los electrodos se ubicaron en las posiciones Fp1, Fp2, C3, C4, P3, P4, O1 y O2, de acuerdo al sistema 10–20 mostrado en la figura.
+* Los electrodos se ubicaron en las posiciones Fp1, Fp2, C3, C4, P3, P4, O1 y O2, de acuerdo al sistema 10–20 mostrado en la figura.
 
-Se aplicó una pequeña cantidad de gel conductor en cada electrodo para optimizar la calidad de la señal.
+* Se aplicó una pequeña cantidad de gel conductor en cada electrodo para optimizar la calidad de la señal.
 
 ### Conexión y calibración:
 
-El dispositivo se sincronizó vía Bluetooth con el software Unicorn Recorder.
+* El dispositivo se sincronizó vía Bluetooth con el software Unicorn Recorder.
 
-Se verificó la impedancia de cada canal (valores ideales < 10 kΩ).
+* Se verificó la impedancia de cada canal (valores ideales < 10 kΩ).
 
-Una vez obtenida la calibración correcta, se inició la adquisición de datos.
+* Una vez obtenida la calibración correcta, se inició la adquisición de datos.
 
 ## Proceso de adquisición de datos
 
