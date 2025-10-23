@@ -2,6 +2,7 @@
 
 Para la captura de señales electroencefalográficas (EEG) se utilizó el Unicorn Hybrid Black, un dispositivo desarrollado por g.tec Medical Engineering, diseñado para aplicaciones de interfaces cerebro-computador (BCI), neurofeedback y monitorización cerebral no invasiva.
 El casco cuenta con 8 electrodos activos dispuestos sobre el cuero cabelludo según el sistema internacional 10–20, permitiendo registrar la actividad eléctrica cerebral en regiones asociadas al control motor, la atención y la toma de decisiones.
+<img width="1084" height="368" alt="image" src="https://github.com/user-attachments/assets/96ce3c43-182c-4dfa-a1a4-1b974f8178f5" />
 
 El sistema se comunica de forma inalámbrica mediante Bluetooth, lo que facilita la adquisición de señales sin interferencias de movimiento ni cables excesivos. El software de control empleado fue Unicorn Suite, el cual permite visualizar, filtrar y almacenar los datos EEG en tiempo real.
 
@@ -40,11 +41,11 @@ El software Unicorn Suite Recorder permitió guardar los datos en formato .CSV o
 
 ## 4. Medio de comunicación y almacenamiento
 
-Medio de transmisión: Bluetooth Low Energy (BLE)
+### Medio de transmisión: Bluetooth Low Energy (BLE)
 
-Rango de frecuencia EEG capturada: 0.5 – 30 Hz
+### Rango de frecuencia EEG capturada: 0.5 – 30 Hz
 
-Formato de salida de datos: CSV con columnas correspondientes a cada canal y marcas temporales
+### Formato de salida de datos: CSV con columnas correspondientes a cada canal y marcas temporales
 
 Software de apoyo: Unicorn Recorder y MATLAB/Python para el análisis posterior
-<img width="1084" height="368" alt="image" src="https://github.com/user-attachments/assets/96ce3c43-182c-4dfa-a1a4-1b974f8178f5" />
+
