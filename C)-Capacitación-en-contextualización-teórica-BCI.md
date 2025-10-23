@@ -12,7 +12,8 @@ El núcleo de cualquier BCI reside en el procesamiento de señales y los algorit
 ## Captación de Señales
 Las BCI se clasifican típicamente según su método de adquisición de la señal cerebral:
 
-### No Invasivas (EEG): Utilizan electrodos colocados en el cuero cabelludo para medir la actividad eléctrica de grandes poblaciones neuronales (Electroencefalografía). Aunque ofrecen baja resolución espacial, son seguras y fáciles de usar, siendo las más comunes en investigación.
+### No Invasivas (EEG): 
+Utilizan electrodos colocados en el cuero cabelludo para medir la actividad eléctrica de grandes poblaciones neuronales (Electroencefalografía). Aunque ofrecen baja resolución espacial, son seguras y fáciles de usar, siendo las más comunes en investigación.
 
 ********### Invasivas (ECoG, Microelectrodos): Implican la implantación quirúrgica de electrodos directamente en la corteza cerebral (Electrocorticografía) o en el tejido neuronal. Esto proporciona señales de mayor ancho de banda y resolución, cruciales para aplicaciones clínicas de alta precisión, como la restauración del control motor en pacientes con parálisis severa.********
 
