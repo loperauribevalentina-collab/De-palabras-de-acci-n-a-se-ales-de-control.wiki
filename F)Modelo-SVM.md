@@ -39,6 +39,8 @@ donde **𝑦𝑖** representa la etiqueta de clase de cada muestra **𝑥𝑖**
 
 ## ¿Por qué se va a usar SVM en este proyecto?
 
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/2dfee0f3-ee22-4460-9cb1-60fa0b112b84" />
+
 Se eligió el modelo SVM por las siguientes razones:
 
 * **Alto rendimiento en clasificación:** SVM es especialmente eficiente en conjuntos de datos con un número limitado de muestras y un alto número de características, lo que es común en proyectos con datos biomédicos o experimentales.
