@@ -1,4 +1,4 @@
-## 🧠 Modelo SVM (Support Vector Machine)
+## Modelo SVM (Support Vector Machine)
 El Modelo SVM (Máquina de Vectores de Soporte) es un algoritmo de aprendizaje supervisado ampliamente utilizado en problemas de clasificación y regresión. Su objetivo principal es encontrar un hiperplano óptimo que separe las clases de datos de la mejor manera posible, maximizando la distancia (margen) entre los puntos más cercanos de cada clase, conocidos como vectores de soporte.
 
 ## ¿Cómo funciona?
@@ -11,16 +11,16 @@ Cuando los datos no son linealmente separables, SVM utiliza una función kernel 
 
 Algunos de los kernels más utilizados son:
 
-* # Lineal: 
+* ### Lineal: 
 Cuando las clases pueden separarse con una línea recta o plano.
 
-* # Polinomial: 
+* ### Polinomial: 
 Útil para relaciones no lineales simples.
 
-* # RBF (Radial Basis Function): 
+* ### RBF (Radial Basis Function): 
 Ideal cuando los datos presentan una separación más compleja.
 
-* # Sigmoide: 
+* ### Sigmoide: 
 Similar a las redes neuronales.
 
 La ecuación general del modelo puede expresarse como:
@@ -53,13 +53,17 @@ donde
 
 Se eligió el modelo SVM por las siguientes razones:
 
-* ### Alto rendimiento en clasificación: SVM es especialmente eficiente en conjuntos de datos con un número limitado de muestras y un alto número de características, lo que es común en proyectos con datos biomédicos o experimentales.
+* ### Alto rendimiento en clasificación: 
+SVM es especialmente eficiente en conjuntos de datos con un número limitado de muestras y un alto número de características, lo que es común en proyectos con datos biomédicos o experimentales.
 
-* ### Robustez ante el sobreajuste: gracias al uso de márgenes máximos y del parámetro de regularización C, el modelo puede controlar el equilibrio entre una buena clasificación y la complejidad del modelo.
+* ### Robustez ante el sobreajuste: 
+Gracias al uso de márgenes máximos y del parámetro de regularización C, el modelo puede controlar el equilibrio entre una buena clasificación y la complejidad del modelo.
 
-* ### Flexibilidad mediante kernels: permite adaptarse a problemas lineales y no lineales, sin necesidad de cambiar la estructura del modelo.
+* ### Flexibilidad mediante kernels: 
+Permite adaptarse a problemas lineales y no lineales, sin necesidad de cambiar la estructura del modelo.
 
-* ### Capacidad de generalización: al enfocarse en los vectores de soporte, SVM evita depender de todos los datos, lo que mejora la capacidad predictiva frente a nuevos casos.
+* ### Capacidad de generalización: 
+Al enfocarse en los vectores de soporte, SVM evita depender de todos los datos, lo que mejora la capacidad predictiva frente a nuevos casos.
 
 ⚙️ Aplicación en este proyecto
 
