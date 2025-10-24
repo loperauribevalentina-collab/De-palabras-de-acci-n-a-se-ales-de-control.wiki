@@ -23,7 +23,7 @@ _La ecuación general del modelo puede expresarse como:_
 
 <img width="255" height="48" alt="image" src="https://github.com/user-attachments/assets/447cbf5d-0988-4374-acf0-b450d3ab57c8" />
 
-donde **w** es el vector de pesos,** 𝑥** es el vector de características y **𝑏** es el sesgo o término independiente.
+donde **w** es el vector de pesos,**𝑥** es el vector de características y **𝑏** es el sesgo o término independiente.
 
 
 _El modelo busca optimizar:_
@@ -41,17 +41,13 @@ donde **𝑦𝑖** representa la etiqueta de clase de cada muestra **𝑥𝑖**
 
 Se eligió el modelo SVM por las siguientes razones:
 
-* ### Alto rendimiento en clasificación: 
-SVM es especialmente eficiente en conjuntos de datos con un número limitado de muestras y un alto número de características, lo que es común en proyectos con datos biomédicos o experimentales.
+* **Alto rendimiento en clasificación:** SVM es especialmente eficiente en conjuntos de datos con un número limitado de muestras y un alto número de características, lo que es común en proyectos con datos biomédicos o experimentales.
 
-* ### Robustez ante el sobreajuste: 
-Gracias al uso de márgenes máximos y del parámetro de regularización C, el modelo puede controlar el equilibrio entre una buena clasificación y la complejidad del modelo.
+* **Robustez ante el sobreajuste:** Gracias al uso de márgenes máximos y del parámetro de regularización C, el modelo puede controlar el equilibrio entre una buena clasificación y la complejidad del modelo.
 
-* ### Flexibilidad mediante kernels: 
-Permite adaptarse a problemas lineales y no lineales, sin necesidad de cambiar la estructura del modelo.
+* **Flexibilidad mediante kernels:** Permite adaptarse a problemas lineales y no lineales, sin necesidad de cambiar la estructura del modelo.
 
-* ### Capacidad de generalización: 
-Al enfocarse en los vectores de soporte, SVM evita depender de todos los datos, lo que mejora la capacidad predictiva frente a nuevos casos.
+* **Capacidad de generalización:** Al enfocarse en los vectores de soporte, SVM evita depender de todos los datos, lo que mejora la capacidad predictiva frente a nuevos casos.
 
 ## Aplicación en este proyecto
 
