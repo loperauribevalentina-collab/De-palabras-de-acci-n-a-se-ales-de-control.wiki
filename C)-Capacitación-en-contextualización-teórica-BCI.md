@@ -49,6 +49,10 @@ Esta conexión entre el lenguaje y la acción se ha demostrado mediante estudios
 
 <img width="365" height="272" alt="image" src="https://github.com/user-attachments/assets/b883ae8a-e5ec-44b3-b50e-9417e1bcedd9" />
 
+El estudio de patrones neurofisiológicos nos permitió seleccionar, 5 palabras de acción (verbos) para el tren superior e inferior:
+
+
+
 ## como se relacionan las 3 anteriores
 <img width="673" height="354" alt="image" src="https://github.com/user-attachments/assets/e5a876ed-323b-40c8-b28b-015deeaf0c07" />
 
