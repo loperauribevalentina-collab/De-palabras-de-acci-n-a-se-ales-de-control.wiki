@@ -19,19 +19,19 @@ Algunos de los kernels más utilizados son:
 
 * **Sigmoide:** Similar a las redes neuronales.
 
-La ecuación general del modelo puede expresarse como:
+_La ecuación general del modelo puede expresarse como:_
 
 <img width="255" height="48" alt="image" src="https://github.com/user-attachments/assets/447cbf5d-0988-4374-acf0-b450d3ab57c8" />
 
-donde **w** es el vector de pesos,** 𝑥** es el vector de características y * 𝑏 es el sesgo o término independiente.
+donde **w** es el vector de pesos,** 𝑥** es el vector de características y **𝑏** es el sesgo o término independiente.
 
 
-El modelo busca optimizar:
+_El modelo busca optimizar:_
 
 
 <img width="164" height="68" alt="image" src="https://github.com/user-attachments/assets/b13286b9-6244-42e0-81f6-e5f88d32b111" />
 
-sujeto a las restricciones:
+_sujeto a las restricciones:_
 
 <img width="258" height="55" alt="image" src="https://github.com/user-attachments/assets/620d6350-7040-49c6-b5fb-c01a4092555f" />
 
