@@ -29,11 +29,7 @@ La ecuación general del modelo puede expresarse como:
 
 donde:
 
-* w es el vector de pesos,
-
-* 𝑥 es el vector de características,
-
-* 𝑏 es el sesgo o término independiente.
+w es el vector de pesos, 𝑥 es el vector de características y 𝑏 es el sesgo o término independiente.
 
 
 El modelo busca optimizar:
@@ -45,9 +41,7 @@ sujeto a las restricciones:
 
 <img width="258" height="55" alt="image" src="https://github.com/user-attachments/assets/620d6350-7040-49c6-b5fb-c01a4092555f" />
 
-donde 
-
-𝑦𝑖 representa la etiqueta de clase de cada muestra 𝑥𝑖
+donde 𝑦𝑖 representa la etiqueta de clase de cada muestra 𝑥𝑖
 
 ## ¿Por qué se va a usar SVM en este proyecto?
 
