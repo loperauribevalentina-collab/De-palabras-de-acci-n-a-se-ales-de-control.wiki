@@ -67,3 +67,6 @@ En clasificación emocional, puede mostrar la activación de regiones frontales 
 
 La combinación de **PSD + CSP** permite capturar información completa del cerebro, tanto en el dominio de la frecuencia como en el espacio, logrando un conjunto de características más robusto para alimentar el modelo SVM.
 Estas características serán la base para que el modelo clasifique correctamente las señales EEG según la actividad o tarea mental registrada.
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/05cadb45-5340-4fc0-a532-a13b14d0496d" />
+
