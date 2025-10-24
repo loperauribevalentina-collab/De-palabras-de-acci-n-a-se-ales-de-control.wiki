@@ -1,1 +1,141 @@
-que es y por que se va a usar
+El Modelo SVM (Máquina de Vectores de Soporte) es un algoritmo de aprendizaje supervisado ampliamente utilizado en problemas de clasificación y regresión. Su objetivo principal es encontrar un hiperplano óptimo que separe las clases de datos de la mejor manera posible, maximizando la distancia (margen) entre los puntos más cercanos de cada clase, conocidos como vectores de soporte.
+
+🔹 ¿Cómo funciona?
+
+SVM busca la frontera de decisión que mejor divide las clases en el espacio de características.
+
+En el caso de datos linealmente separables, el modelo encuentra un hiperplano lineal que maximiza el margen entre las clases.
+
+Cuando los datos no son linealmente separables, SVM utiliza una función kernel que proyecta los datos a un espacio de mayor dimensión, donde sí puedan separarse.
+
+Algunos de los kernels más utilizados son:
+
+Lineal: cuando las clases pueden separarse con una línea recta o plano.
+
+Polinomial: útil para relaciones no lineales simples.
+
+RBF (Radial Basis Function): ideal cuando los datos presentan una separación más compleja.
+
+Sigmoide: similar a las redes neuronales.
+
+La ecuación general del modelo puede expresarse como:
+
+𝑓
+(
+𝑥
+)
+=
+sign
+(
+𝑤
+𝑇
+𝑥
++
+𝑏
+)
+f(x)=sign(w
+T
+x+b)
+
+donde:
+
+𝑤
+w es el vector de pesos,
+
+𝑥
+x es el vector de características,
+
+𝑏
+b es el sesgo o término independiente.
+
+El modelo busca optimizar:
+
+min
+⁡
+𝑤
+,
+𝑏
+1
+2
+∥
+𝑤
+∥
+2
+w,b
+min
+	​
+
+2
+1
+	​
+
+∥w∥
+2
+
+sujeto a las restricciones:
+
+𝑦
+𝑖
+(
+𝑤
+𝑇
+𝑥
+𝑖
++
+𝑏
+)
+≥
+1
+,
+∀
+𝑖
+y
+i
+	​
+
+(w
+T
+x
+i
+	​
+
++b)≥1,∀i
+
+donde 
+𝑦
+𝑖
+y
+i
+	​
+
+ representa la etiqueta de clase de cada muestra 
+𝑥
+𝑖
+x
+i
+	​
+
+.
+
+💡 ¿Por qué se va a usar SVM en este proyecto?
+
+Se eligió el modelo SVM por las siguientes razones:
+
+Alto rendimiento en clasificación: SVM es especialmente eficiente en conjuntos de datos con un número limitado de muestras y un alto número de características, lo que es común en proyectos con datos biomédicos o experimentales.
+
+Robustez ante el sobreajuste: gracias al uso de márgenes máximos y del parámetro de regularización 
+𝐶
+C, el modelo puede controlar el equilibrio entre una buena clasificación y la complejidad del modelo.
+
+Flexibilidad mediante kernels: permite adaptarse a problemas lineales y no lineales, sin necesidad de cambiar la estructura del modelo.
+
+Capacidad de generalización: al enfocarse en los vectores de soporte, SVM evita depender de todos los datos, lo que mejora la capacidad predictiva frente a nuevos casos.
+
+⚙️ Aplicación en este proyecto
+
+En el contexto de este trabajo, el modelo SVM se empleará para clasificar las muestras según las características extraídas previamente (ver sección “Extracción de características”).
+El objetivo es determinar la categoría o condición asociada a cada muestra —por ejemplo, distinguir entre clases normales y anómalas— basándose en las variables representativas de cada registro.
+
+El modelo será entrenado con un conjunto de datos etiquetado, aplicando técnicas de validación cruzada y ajuste de hiperparámetros (como el tipo de kernel y el valor de 
+𝐶
+C) para optimizar su rendimiento.
