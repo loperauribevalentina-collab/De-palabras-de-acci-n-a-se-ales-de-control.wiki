@@ -65,7 +65,7 @@ Permite adaptarse a problemas lineales y no lineales, sin necesidad de cambiar l
 * ### Capacidad de generalización: 
 Al enfocarse en los vectores de soporte, SVM evita depender de todos los datos, lo que mejora la capacidad predictiva frente a nuevos casos.
 
-⚙️ Aplicación en este proyecto
+## Aplicación en este proyecto
 
 En el contexto de este trabajo, el modelo SVM se empleará para clasificar las muestras según las características extraídas previamente (ver sección “Extracción de características”).
 El objetivo es determinar la categoría o condición asociada a cada muestra —por ejemplo, distinguir entre clases normales y anómalas— basándose en las variables representativas de cada registro.
