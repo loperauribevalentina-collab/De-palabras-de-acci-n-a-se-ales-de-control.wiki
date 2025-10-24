@@ -54,6 +54,9 @@ El estudio de patrones neurofisiológicos nos permitió seleccionar, 5 palabras 
 ## como se relacionan las 3 anteriores
 <img width="673" height="354" alt="image" src="https://github.com/user-attachments/assets/e5a876ed-323b-40c8-b28b-015deeaf0c07" />
 
+<img width="487" height="243" alt="image" src="https://github.com/user-attachments/assets/f26810aa-3eaf-463a-a0c4-0bfd62cc38ab" />
+
+
 # hablar de la importancia de los filtros digitales
 <img width="673" height="332" alt="image" src="https://github.com/user-attachments/assets/1b98321b-a085-462c-bf99-28f62da66f25" />
 
