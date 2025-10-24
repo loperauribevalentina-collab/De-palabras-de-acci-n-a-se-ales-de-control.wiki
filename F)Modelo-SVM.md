@@ -11,13 +11,13 @@ Cuando los datos no son linealmente separables, SVM utiliza una función kernel 
 
 Algunos de los kernels más utilizados son:
 
-* ### **Lineal:** Cuando las clases pueden separarse con una línea recta o plano.
+* **Lineal:** Cuando las clases pueden separarse con una línea recta o plano.
 
-* ### **Polinomial**: Útil para relaciones no lineales simples.
+* **Polinomial**: Útil para relaciones no lineales simples.
 
-* ### **RBF (Radial Basis Function):** Ideal cuando los datos presentan una separación más compleja.
+* **RBF (Radial Basis Function):** Ideal cuando los datos presentan una separación más compleja.
 
-* ### **Sigmoide:** Similar a las redes neuronales.
+* **Sigmoide:** Similar a las redes neuronales.
 
 La ecuación general del modelo puede expresarse como:
 
