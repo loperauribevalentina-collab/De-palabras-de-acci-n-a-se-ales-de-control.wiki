@@ -19,5 +19,10 @@ Se registran con electroencefalografía (EEG) y representan los cambios en la ac
 
 # Cronograma
 ##  Objetivos cumplidos para la muestra del proyecto ante el grupo Automatización II
+<img width="314" height="414" alt="image" src="https://github.com/user-attachments/assets/02d55c75-c837-437a-a482-c4c34d750d47" />
+
 ## Objetivos cumplidos para la entrega 1 del proyecto
+<img width="298" height="672" alt="image" src="https://github.com/user-attachments/assets/759370a8-bc29-4cd0-8b3e-a2e91eb82dab" />
+
 ## Objetivos por cumplir para culminar el curso
+<img width="317" height="482" alt="image" src="https://github.com/user-attachments/assets/b83f18ea-7472-4587-8650-5b3598a8defa" />
