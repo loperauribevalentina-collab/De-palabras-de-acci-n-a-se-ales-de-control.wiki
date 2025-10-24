@@ -59,10 +59,16 @@ En los sistemas de interfaz cerebro–computadora (BCI), los paradigmas de Motor
 <img width="487" height="243" alt="image" src="https://github.com/user-attachments/assets/f26810aa-3eaf-463a-a0c4-0bfd62cc38ab" />
 
 
-# hablar de la importancia de los filtros digitales
+# Importancia de los filtros digitales en experimentos BCI
+
+En los experimentos de Motor Imagery (MI) basados en EEG, las señales cerebrales que se registran son muy débiles (del orden de microvoltios) y están contaminadas por ruido fisiológico y ambiental, como actividad muscular (EMG), parpadeos (EOG), interferencia eléctrica (50/60 Hz) o artefactos de movimiento.
+Por ello, antes del análisis o la clasificación, se aplican filtros digitales que permiten aislar las frecuencias de interés y suprimir componentes no deseados, mejorando la relación señal–ruido (SNR).
+
 <img width="673" height="332" alt="image" src="https://github.com/user-attachments/assets/1b98321b-a085-462c-bf99-28f62da66f25" />
 
+En conclusión los filtros digitales son una etapa crítica del preprocesamiento en BCI, ya que permiten extraer la información neuronal relevante, minimizar interferencias y garantizar que los patrones cerebrales analizados (como la desincronización mu o beta) representen verdaderamente la actividad motora imaginada, y no ruido. Sin un filtrado adecuado, el sistema no podría distinguir de manera confiable los estados mentales ni ofrecer retroalimentación precisa al usuario.
 
+# Evidencia del encuentro
 
 <img width="2332" height="1605" alt="image" src="https://github.com/user-attachments/assets/5febf352-8792-40b7-bbe6-a84fda338475" />
 
