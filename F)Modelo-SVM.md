@@ -52,6 +52,6 @@ Se eligió el modelo SVM por las siguientes razones:
 ## Aplicación en este proyecto
 
 En el contexto de este trabajo, el modelo SVM se empleará para clasificar las muestras según las características extraídas previamente (ver sección “Extracción de características”).
-El objetivo es determinar la categoría o condición asociada a cada muestra —por ejemplo, distinguir entre clases normales y anómalas— basándose en las variables representativas de cada registro.
+El objetivo es determinar la categoría o condición asociada a cada muestra basándose en las variables representativas de cada registro.
 
 El modelo será entrenado con un conjunto de datos etiquetado, aplicando técnicas de validación cruzada y ajuste de hiperparámetros (como el tipo de kernel y el valor de C para optimizar su rendimiento.
