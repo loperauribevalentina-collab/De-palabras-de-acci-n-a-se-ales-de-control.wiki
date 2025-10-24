@@ -1,6 +1,6 @@
 # Objetivo general
 
-Analizar el potencial de las Action Words (AW) como estímulos capaces de generar patrones neuronales diferenciables que puedan emplearse como señales de control en interfaces cerebro-computadora (BCI), contribuyendo al desarrollo de un nuevo paradigma de interacción lenguaje-motor para aplicaciones neurotecnológicas.
+Analizar el potencial de las Action Words (AW) como estímulos capaces de generar patrones neuronales diferenciables que puedan emplearse como señales de control en interfaces cerebro-computadora (BCI), clasificando en señales emitidas por el tren superior o inferior del cuerpo, contribuyendo al desarrollo de un nuevo paradigma de interacción lenguaje-motor para aplicaciones neurotecnológicas.
 
 ## Objetivos específicos
 * Caracterizar los patrones neuronales asociados al procesamiento semántico de Action Words durante tareas de lectura, imaginación y visualización motora.
