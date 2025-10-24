@@ -51,8 +51,10 @@ El estudio de patrones neurofisiológicos nos permitió seleccionar, 5 palabras 
 <img width="198" height="182" alt="image" src="https://github.com/user-attachments/assets/1b446715-5063-44ed-a7f2-f5ba88363ada" />
 
 
-## como se relacionan las 3 anteriores
+## ¿Cómo se relacionan los 3 paradigmas anteriores?
 <img width="673" height="354" alt="image" src="https://github.com/user-attachments/assets/e5a876ed-323b-40c8-b28b-015deeaf0c07" />
+
+En los sistemas de interfaz cerebro–computadora (BCI), los paradigmas de Motor Observation, Action Words y Motor Imagery se relacionan estrechamente, ya que todos activan de forma parcial o completa la red motora cerebral (corteza motora primaria, área premotora, área motora suplementaria y cerebelo), vinculada al sistema de neuronas espejo. En el paradigma de Motor Observation, la activación motora se produce de manera exógena, cuando el usuario observa una acción y su cerebro simula internamente el movimiento observado. En Action Words, la activación tiene un componente cognitivo-semántico, pues escuchar o leer palabras de acción (“caminar”, “agarrar”) evoca representaciones motoras asociadas al significado del verbo, fortaleciendo la conexión entre lenguaje y sistema motor. Finalmente, en Motor Imagery, la activación es endógena, ya que el usuario imagina ejecutar la acción sin realizarla físicamente, generando patrones neurales semejantes a los del movimiento real. Estos tres paradigmas pueden emplearse de manera combinada para potenciar la respuesta cortical y mejorar la discriminación de patrones motores (ERSP) durante la evaluación del BCI, optimizando tanto la tasa de clasificación como la retroalimentación en línea del sistema
 
 <img width="487" height="243" alt="image" src="https://github.com/user-attachments/assets/f26810aa-3eaf-463a-a0c4-0bfd62cc38ab" />
 
