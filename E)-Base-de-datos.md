@@ -7,7 +7,7 @@ Las condiciones mencionadas siguen el mismo protocolo de tiempo: comenzando con 
 <img width="1623" height="764" alt="image" src="https://github.com/user-attachments/assets/7c5b2452-9fad-4582-bfdb-f2c3ee54b926" />
 
 
-# Base de datos
+# Constitución base de datos
 <img width="1246" height="303" alt="image" src="https://github.com/user-attachments/assets/d6754435-9aae-49c0-ad17-761fa18fdec1" />
 
 
