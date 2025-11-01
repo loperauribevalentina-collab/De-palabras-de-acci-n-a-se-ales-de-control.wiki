@@ -7,11 +7,12 @@ Las condiciones mencionadas siguen el mismo protocolo de tiempo: comenzando con 
 <img width="1623" height="764" alt="image" src="https://github.com/user-attachments/assets/7c5b2452-9fad-4582-bfdb-f2c3ee54b926" />
 
 
-<img width="964" height="444" alt="image" src="https://github.com/user-attachments/assets/3591a40b-9e6b-4e7f-8ce5-9544ccaf8761" />
 # Base de datos
 <img width="1246" height="303" alt="image" src="https://github.com/user-attachments/assets/d6754435-9aae-49c0-ad17-761fa18fdec1" />
 
-<img width="942" height="705" alt="image" src="https://github.com/user-attachments/assets/fa222188-34e3-48e4-a815-51cf9d11a2c9" />
+
+
+
 
 
 
