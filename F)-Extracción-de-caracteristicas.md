@@ -21,6 +21,9 @@ Ambas técnicas se complementan, ya que la primera analiza la frecuencia de las 
 La Densidad Espectral de Potencia (PSD) mide cuánta energía o potencia tiene una señal EEG en cada rango de frecuencia.
 Esto es importante porque las diferentes bandas del EEG (como alfa, beta, theta, delta y gamma) están asociadas con distintos estados mentales y cognitivos.
 
+<img width="1052" height="639" alt="image" src="https://github.com/user-attachments/assets/67daffa8-24f4-4438-a776-049d8cbc6dcf" />
+
+
 ### ¿Cómo se calcula?
 
 Se obtiene aplicando la Transformada Rápida de Fourier (FFT) o el método de Welch, que permiten descomponer la señal en sus componentes de frecuencia.
@@ -46,6 +49,9 @@ Así, el PSD permite identificar qué tan activa está cada región cerebral dur
 El CSP (Patrón Espacial Común) es una técnica matemática usada para resaltar las diferencias espaciales en las señales EEG entre dos clases (por ejemplo, entre la imaginación de mover la mano izquierda o derecha).
 
 Permite encontrar combinaciones lineales de electrodos que maximizan la varianza de una clase y la minimizan en la otra, generando así patrones espaciales discriminativos.
+
+<img width="920" height="621" alt="image" src="https://github.com/user-attachments/assets/fc53ed69-773a-4ea3-844f-00f4a1b6c422" />
+
 
 ### ¿Cómo se calcula?
 
