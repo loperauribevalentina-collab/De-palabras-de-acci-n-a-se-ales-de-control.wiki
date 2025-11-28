@@ -17,17 +17,17 @@ El proceso evaluó un total de 180 combinaciones, resultantes de variar:
 
 * **Ponderación de los vecinos (weights):**
 
-* _uniform:_ todos los vecinos tienen el mismo peso
+_uniform:_ todos los vecinos tienen el mismo peso
 
-* _distance:_ los vecinos más cercanos tienen mayor influencia
+_distance:_ los vecinos más cercanos tienen mayor influencia
 
-**Métrica de distancia (metric):**
+* **Métrica de distancia (metric):**
 
-* euclidean
+_euclidean_
 
-* manhattan
+_manhattan_
 
-* minkowski
+_minkowski_
 
 Cálculo de combinaciones: 30(k)×2(weights)×3(metrics)=180combinaciones
 
