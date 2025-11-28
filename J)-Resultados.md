@@ -14,18 +14,25 @@ La siguiente gráfica muestra el comportamiento del accuracy del modelo KNN al v
 El mejor score de validación cruzada obtenido fue = **0.6628**
 Este valor sugiere un rendimiento moderado, consistente con lo reportado en la literatura para paradigmas basados en lenguaje y procesamiento semántico.
 Evaluación sobre datos de prueba
+
 La Tabla 3 presenta las métricas obtenidas en el conjunto de prueba con KNN. 
 
 <img width="326" height="288" alt="image" src="https://github.com/user-attachments/assets/b8bfc02a-4ad6-421a-8da6-916900cc9a1f" />
 El accuracy final de 0.67 coincide estrechamente con la precisión estimada por validación cruzada (0.6628), lo que sugiere un modelo estable y sin sobreajuste significativo.
+
 **Matriz de confusión**
+
 La siguiente figura resume la capacidad del modelo para discriminar entre clases.
 
 <img width="484" height="490" alt="image" src="https://github.com/user-attachments/assets/7d296259-c1c0-43b1-a289-95d404b623c3" />
 
 
-Los resultados obtenidos con el modelo KNN muestran un desempeño moderado, con un accuracy total de 0.67 (Tabla 3), valor que coincide de forma estrecha con la estimación obtenida mediante validación cruzada (0.6628). Esta similitud entre el rendimiento en validación cruzada y el conjunto de prueba sugiere que el modelo presenta buena estabilidad y no evidencia sobreajuste significativo, lo cual es consistente con el comportamiento esperado de KNN bajo configuraciones de hiperparámetros adecuadamente optimizadas.
-En términos de discriminación entre clases, el modelo presenta un comportamiento desigual. La clase “Arm” alcanza un recall de 0.74, mientras que la clase “Leg” obtiene un recall de 0.60. La matriz de confusión (Figura X) confirma esta asimetría: la clase Leg concentra un número mayor de falsos negativos (453), lo que indica que el modelo tiende a confundir estas muestras con la clase Arm. Este patrón sugiere que las características asociadas a una de las categorías presentan mayor consistencia interna, mientras que las de la otra clase muestran mayor variabilidad, dificultando su separación.
+Los resultados obtenidos con el modelo KNN muestran un desempeño moderado, con un accuracy total de 0.67, valor que coincide de forma estrecha con la estimación obtenida mediante validación cruzada (0.6628). Esta similitud entre el rendimiento en validación cruzada y el conjunto de prueba sugiere que el modelo presenta buena estabilidad y no evidencia sobreajuste significativo, lo cual es consistente con el comportamiento esperado de KNN bajo configuraciones de hiperparámetros adecuadamente optimizadas.
+
+En términos de discriminación entre clases, el modelo presenta un comportamiento desigual. La clase “Arm” alcanza un recall de 0.74, mientras que la clase “Leg” obtiene un recall de 0.60. La matriz de confusión confirma esta asimetría: la clase Leg concentra un número mayor de falsos negativos (453), lo que indica que el modelo tiende a confundir estas muestras con la clase Arm. Este patrón sugiere que las características asociadas a una de las categorías presentan mayor consistencia interna, mientras que las de la otra clase muestran mayor variabilidad, dificultando su separación.
+
+## MODELOS SVM Y LDA
+
 Los resultados obtenidos con los clasificadores SVM y LDA, evaluados sobre los tres paradigmas experimentales (AW, MI y MO), muestran un comportamiento consistente y muy cercano al nivel de azar (~50 %). Tanto la precisión, el recall y el F1-score se mantienen en el intervalo 0.48–0.56 en todos los casos, y las matrices de confusión revelan una distribución simétrica de aciertos y errores entre las clases ARM y LEG.
 Aunque los valores de LDA son ligeramente superiores en MI y MO, la mejora es mínima y no representa una discriminabilidad real entre clases. En general, ambos modelos evidencian que los patrones EEG obtenidos con esta configuración experimental no presentan separabilidad clara entre movimientos de miembros superiores e inferiores.
 
