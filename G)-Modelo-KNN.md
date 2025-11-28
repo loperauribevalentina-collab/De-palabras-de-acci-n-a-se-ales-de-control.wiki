@@ -21,36 +21,28 @@ _uniform:_ todos los vecinos tienen el mismo peso
 
 _distance:_ los vecinos más cercanos tienen mayor influencia
 
-* **Métrica de distancia (metric):**
+* **Métrica de distancia (metric):** euclidean, manhattan y minkowski
 
-_euclidean_
-
-_manhattan_
-
-_minkowski_
-
-Cálculo de combinaciones: 30(k)×2(weights)×3(metrics)=180combinaciones
+Cálculo de combinaciones: 30(k) × 2(weights) × 3(metrics) = 180combinaciones
 
 ## Métricas de distancia utilizadas
 
 En KNN, la noción de “vecino cercano” depende completamente de la métrica de distancia. Cada métrica define la proximidad entre muestras de manera distinta:
 
-# a) Distancia Euclidiana
+**Distancia Euclidiana**
 
 Es la distancia en línea recta entre dos puntos.
 Es adecuada cuando las características están normalizadas y no existen valores extremos que dominen la medición.
 
-# b) Distancia Manhattan
+**Distancia Manhattan**
 
 Suma las diferencias absolutas entre las características.
 Es menos sensible al ruido y útil cuando los datos presentan cambios bruscos o distribuciones irregulares.
 
-# c) Distancia Minkowski
+**Distancia Minkowski**
 
 Es una generalización de las dos anteriores.
-Dependiendo del parámetro 
-𝑝
-p, puede comportarse como distancia manhattan (p=1) o euclidiana (p=2).
+Dependiendo del parámetro p, puede comportarse como distancia manhattan (p=1) o euclidiana (p=2).
 Permite mayor flexibilidad en la forma de medir la proximidad.
 
 ## Selección del mejor modelo
