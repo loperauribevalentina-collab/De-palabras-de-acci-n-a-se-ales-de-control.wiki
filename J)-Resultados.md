@@ -10,6 +10,7 @@ _**Los mejores hiperparámetros encontrados fueron:**_
 * **metric:** manhattan    
 * **n_neighbors:** 30     
 * **weights:** distance
+
 La siguiente gráfica muestra el comportamiento del accuracy del modelo KNN al variar el número de vecinos (k). Este análisis permitió identificar la tendencia general del modelo y confirmar por qué GridSearchCV seleccionó k = 30 como uno de los mejores valores dentro del rango evaluado.
 
 <img width="576" height="453" alt="image" src="https://github.com/user-attachments/assets/b5c668cd-ae8b-46b1-8ae1-fa0f4648e381" />
