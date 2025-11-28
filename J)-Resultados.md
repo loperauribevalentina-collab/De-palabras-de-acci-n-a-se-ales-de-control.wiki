@@ -15,9 +15,10 @@ El mejor score de validación cruzada obtenido fue = **0.6628**
 Este valor sugiere un rendimiento moderado, consistente con lo reportado en la literatura para paradigmas basados en lenguaje y procesamiento semántico.
 Evaluación sobre datos de prueba
 
-La Tabla 3 presenta las métricas obtenidas en el conjunto de prueba con KNN. 
+La siguiente tabla presenta las métricas obtenidas en el conjunto de prueba con KNN. 
 
 <img width="326" height="288" alt="image" src="https://github.com/user-attachments/assets/b8bfc02a-4ad6-421a-8da6-916900cc9a1f" />
+
 El accuracy final de 0.67 coincide estrechamente con la precisión estimada por validación cruzada (0.6628), lo que sugiere un modelo estable y sin sobreajuste significativo.
 
 **Matriz de confusión**
