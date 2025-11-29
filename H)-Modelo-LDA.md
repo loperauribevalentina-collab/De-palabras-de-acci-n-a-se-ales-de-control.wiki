@@ -10,6 +10,9 @@ LDA proyecta los datos en una nueva dirección donde las clases quedan lo más s
 LDA es especialmente útil cuando se trabaja con datos altamente dimensionales, como señales EEG, donde es necesario extraer patrones discriminativos entre dos condiciones (por ejemplo, Arm vs Leg).
 En BCI (Brain–Computer Interface), LDA es uno de los clasificadores más usados debido a su simplicidad, robustez al ruido y excelente desempeño cuando se combina con CSP.
 
+<img width="668" height="447" alt="image" src="https://github.com/user-attachments/assets/2c84b422-3f5a-40b0-a6b6-576341616a54" />
+
+
 ## ¿Cómo funciona LDA?
 
 LDA busca una combinación lineal de las características, tal que:
