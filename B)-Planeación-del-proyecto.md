@@ -26,3 +26,5 @@ Se registran con electroencefalografía (EEG) y representan los cambios en la ac
 
 ## Objetivos por cumplir para culminar el curso
 <img width="317" height="482" alt="image" src="https://github.com/user-attachments/assets/b83f18ea-7472-4587-8650-5b3598a8defa" />
+
+Se concluye que para la entrega final se lograron completar todos los objetivos propuestos
